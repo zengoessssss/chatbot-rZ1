@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Property Recommendation Chatbot</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="app-container">
+            <div class="sidebar">
+                <div class="sidebar-header">
+                    <h2>PropertyBot</h2>
+                </div>
+                <div class="sidebar-menu">
+                    <button id="new-chat-btn"><i class="fas fa-plus"></i> New Chat</button>
+                    <button id="favorites-btn"><i class="fas fa-heart"></i> Favorites</button>
+                    <button id="feedback-btn"><i class="fas fa-comment"></i> Feedback</button>
+                </div>
+            </div>
+            <div class="main-content">
+                <div class="chat-container">
+                    <div class="chat-messages" id="chat-messages">
+                        <!-- Messages will be added here dynamically -->
+                    </div>
+                    <div class="chat-input-container">
+                        <input type="text" id="user-input" placeholder="Type your message here...">
+                        <button id="send-btn"><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+                <div class="property-display" id="property-display">
+                    <!-- Property recommendations will be displayed here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Feedback Modal -->
+    <div id="feedback-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Provide Feedback</h2>
+            <div class="rating">
+                <span class="star" data-rating="1">&#9733;</span>
+                <span class="star" data-rating="2">&#9733;</span>
+                <span class="star" data-rating="3">&#9733;</span>
+                <span class="star" data-rating="4">&#9733;</span>
+                <span class="star" data-rating="5">&#9733;</span>
+            </div>
+            <textarea id="feedback-text" placeholder="Tell us about your experience..."></textarea>
+            <button id="submit-feedback">Submit Feedback</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
